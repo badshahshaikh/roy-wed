@@ -41,8 +41,7 @@ export const weddingStories: WeddingStory[] = [
     title: 'A Wedding in Mumbai',
     location: 'Mumbai',
     year: '2026',
-    image:
-      'https://images.pexels.com/photos/38785696/pexels-photo-38785696.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    image: '/images/story-mumbai-1.webp',
     description: 'A grand celebration where tradition met the sea breeze of the city that never sleeps.',
     span: 'tall',
   },
@@ -61,8 +60,7 @@ export const weddingStories: WeddingStory[] = [
     title: 'An Intimate Love Story',
     location: 'Goa',
     year: '2026',
-    image:
-      'https://images.pexels.com/photos/10123068/pexels-photo-10123068.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    image: '/images/story-goa-1.webp',
     description: 'Sunset vows by the ocean, with only the waves as witnesses.',
     span: 'normal',
   },
@@ -71,8 +69,7 @@ export const weddingStories: WeddingStory[] = [
     title: 'Vows in Monochrome',
     location: 'Udaipur',
     year: '2025',
-    image:
-      'https://images.pexels.com/photos/32862210/pexels-photo-32862210.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    image: '/images/story-udaipur-1.webp',
     description: 'A study in contrast — drama, emotion, and timeless elegance.',
     span: 'normal',
   },
@@ -81,8 +78,7 @@ export const weddingStories: WeddingStory[] = [
     title: 'Sacred Traditions',
     location: 'Kolkata',
     year: '2025',
-    image:
-      'https://images.pexels.com/photos/32327732/pexels-photo-32327732.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    image: '/images/story-kolkata-1.webp',
     description: 'Every ritual, every blessing, preserved in cinematic detail.',
     span: 'wide',
   },
@@ -91,8 +87,7 @@ export const weddingStories: WeddingStory[] = [
     title: 'The First Dance',
     location: 'Delhi',
     year: '2025',
-    image:
-      'https://images.pexels.com/photos/28123410/pexels-photo-28123410.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    image: '/images/story-delhi-1.webp',
     description: 'A single moment suspended in light, music, and forever.',
     span: 'tall',
   },
@@ -104,8 +99,7 @@ export const films: FilmEntry[] = [
     title: 'The Roy Wedding Film — Mumbai',
     location: 'Mumbai',
     year: '2026',
-    image:
-      'https://images.pexels.com/photos/32483856/pexels-photo-32483856.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    image: '/images/film-mumbai-1.webp',
     duration: '4:32',
   },
   {
@@ -113,8 +107,7 @@ export const films: FilmEntry[] = [
     title: 'A Royal Celebration — Jaipur',
     location: 'Jaipur',
     year: '2026',
-    image:
-      'https://images.pexels.com/photos/17000480/pexels-photo-17000480.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    image: '/images/film-jaipur-1.webp',
     duration: '5:18',
   },
   {
@@ -122,8 +115,7 @@ export const films: FilmEntry[] = [
     title: 'Intimate Vows — Goa',
     location: 'Goa',
     year: '2026',
-    image:
-      'https://images.pexels.com/photos/8845902/pexels-photo-8845902.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    image: '/images/film-goa-1.webp',
     duration: '3:47',
   },
 ];
@@ -133,22 +125,19 @@ export const services: Service[] = [
     id: 'wedding-photography',
     name: 'Wedding Photography',
     description: 'Editorial-quality photographs that capture every glance, tear, and celebration.',
-    image:
-      'https://images.pexels.com/photos/29891248/pexels-photo-29891248.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: '/images/service-photography-1.webp',
   },
   {
     id: 'wedding-cinematography',
     name: 'Wedding Cinematography',
     description: 'Cinematic films crafted with the artistry and pacing of a feature production.',
-    image:
-      'https://images.pexels.com/photos/3062541/pexels-photo-3062541.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: '/images/service-cinematography-1.webp',
   },
   {
     id: 'pre-wedding',
     name: 'Pre-Wedding',
     description: 'Stories told before the big day — location, mood, and the two of you.',
-    image:
-      'https://images.pexels.com/photos/8815319/pexels-photo-8815319.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: '/images/service-prewedding-1.webp',
   },
   {
     id: 'haldi',
@@ -230,22 +219,19 @@ export const testimonials: Testimonial[] = [
 ];
 
 export const instagramImages: string[] = [
-  'https://images.pexels.com/photos/21751236/pexels-photo-21751236.jpeg?auto=compress&cs=tinysrgb&w=600',
-  'https://images.pexels.com/photos/38147801/pexels-photo-38147801.jpeg?auto=compress&cs=tinysrgb&w=600',
-  'https://images.pexels.com/photos/35508916/pexels-photo-35508916.jpeg?auto=compress&cs=tinysrgb&w=600',
-  'https://images.pexels.com/photos/22679062/pexels-photo-22679062.jpeg?auto=compress&cs=tinysrgb&w=600',
-  'https://images.pexels.com/photos/30739867/pexels-photo-30739867.jpeg?auto=compress&cs=tinysrgb&w=600',
-  'https://images.pexels.com/photos/24549086/pexels-photo-24549086.jpeg?auto=compress&cs=tinysrgb&w=600',
+  '/images/instagram-1.webp',
+  '/images/instagram-2.webp',
+  '/images/instagram-3.webp',
+  '/images/instagram-4.webp',
+  '/images/instagram-5.webp',
+  '/images/instagram-6.webp',
 ];
 
-export const aboutImage =
-  'https://images.pexels.com/photos/38383591/pexels-photo-38383591.jpeg?auto=compress&cs=tinysrgb&w=1200';
+export const aboutImage = '/images/about-main-1.webp';
 
-export const aboutSecondaryImage =
-  'https://images.pexels.com/photos/32109232/pexels-photo-32109232.jpeg?auto=compress&cs=tinysrgb&w=800';
+export const aboutSecondaryImage = '/images/about-secondary-1.webp';
 
-export const ctaBackgroundImage =
-  'https://images.pexels.com/photos/38785696/pexels-photo-38785696.jpeg?auto=compress&cs=tinysrgb&w=1920';
+export const ctaBackgroundImage = '/images/cta-background-1.webp';
 
 export const navLinks = [
   { label: 'Stories', href: '#stories' },
